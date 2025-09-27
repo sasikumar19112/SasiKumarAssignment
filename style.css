@@ -1,0 +1,81 @@
+.container{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.card1{
+   width: 200px;
+   height: 400px;
+   /* border: 6px solid orange; */
+  
+   z-index: 0;
+   border-radius: 20px;
+ 
+}
+.card2{
+   width: 200px;
+   height: 400px;
+  
+
+}
+.card3{
+   width: 200px;
+   height: 400px;
+    
+
+}
+.innercard{
+      text-align: center;
+     border:5px solid black;
+     
+     border-radius: 20px;
+    width: 200px;
+     height: 250px;
+     
+  
+   background-color: black;
+   
+  
+   
+  
+      
+     
+}
+.innercard p {
+    color: aliceblue;
+}
+.innercard h4{
+    color: white;
+}
+.card1 img{
+    margin: 0px;
+    padding: 5 px;
+    border-radius: 30px;
+    border: 5px solid orange;
+  
+}
+.card2 img{
+    margin: 0px;
+    padding: 5 px;
+    border-radius: 30px;
+    border: 5px solid orange;
+  
+}
+
+.card3 img{
+    margin: 0px;
+    padding: 5 px;
+    border-radius: 30px;
+    border: 5px solid orange;
+  
+}
+.btn{
+    background-color: orange;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: orangered;
+}
